@@ -1,4 +1,3 @@
-# Amazon_frontend_clone
 # 🛒 Amazon Frontend Clone
 
 A beginner-friendly **Amazon Homepage Clone** built using HTML and CSS. This project recreates the look and feel of Amazon's shopping homepage while practicing frontend web development fundamentals.
